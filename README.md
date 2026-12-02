@@ -1,6 +1,8 @@
-# Minimal Pixel Persona (`minimal-pixel-persona`)
+# 像素人生 · Pixel Life (`pixel-life`)
 
-一套可复用的 Agent Skill：将真实日常照片延展为**风格高度统一、配色随场景演化、去模板化真实风景**的极简复古像素风「1:1 头像 + 16:9 背景」个人系列。
+**中文** | [English](./README.en.md)
+
+一套可复用的 Agent Skill：将真实日常照片延展为**风格高度统一、配色随场景演化、去模板化真实风景**的极简复古像素风「1:1 头像 + 16:9 背景」个人成长系列。
 
 > **核心特色**：
 > - **无五官极简人格锁死**：不画眼睛/鼻子/嘴巴，只保留本人最具辨识度的真实面部标志（如固定坐标与精确 `8×8` 尺寸的痣、或眉钉/耳饰），不同时期头像来回切换时标志纹丝不动；
@@ -12,7 +14,7 @@
 
 ## 开源成品示例（7 组不同人生阶段与城市切片）
 
-以下全部像素画成品均由作者开源贡献，可直接作为风格锚点（Style Anchor）供你的 Agent 参考生图（不含任何真实原照）：
+以下全部像素画成品均由作者无偿开源，可直接作为风格锚点（Style Anchor）供你的 Agent 参考生图（不含任何真实原照）：
 
 | 主题与配色 | 1:1 像素头像 | 16:9 真实场景像素背景 |
 | :--- | :---: | :---: |
@@ -30,26 +32,28 @@
 
 ### Antigravity（全局可用）
 ```bash
-git clone https://github.com/bihangchi9-creator/minimal-pixel-persona.git \
-  ~/.gemini/config/skills/minimal-pixel-persona
+git clone https://github.com/bihangchi9-creator/pixel-life.git \
+  ~/.gemini/config/skills/pixel-life
 ```
 
 ### 项目级（`.agents/skills/`）
 ```bash
-git clone https://github.com/bihangchi9-creator/minimal-pixel-persona.git \
-  .agents/skills/minimal-pixel-persona
+git clone https://github.com/bihangchi9-creator/pixel-life.git \
+  .agents/skills/pixel-life
 ```
 
 ### Claude Code / Codex / 其他支持 SKILL.md 的客户端
-将本仓库放到对应的 `skills/minimal-pixel-persona/` 目录即可自动发现。
+将本仓库放到对应的 `skills/pixel-life/` 目录即可自动发现，在对话里直接说「用像素人生 / Pixel Life 根据我的照片生成像素头像和背景」即可触发。
 
 ---
 
 ## 目录结构
 
 ```text
-minimal-pixel-persona/
+pixel-life/
 ├── SKILL.md                       # Skill 主指令（生图 SOP、无五官铁律、配色与验收流程）
+├── README.md                      # 中文说明与 7 组示例画廊
+├── README.en.md                   # English documentation & gallery
 ├── references/
 │   └── prompt-patterns.md         # 头像/背景提示词模板、发型词表与踩坑修复指南
 ├── scripts/

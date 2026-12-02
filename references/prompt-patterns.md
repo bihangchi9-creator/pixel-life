@@ -1,6 +1,6 @@
 # Prompt Patterns & Visual Debugging Guide
 
-Battle-tested prompt templates and failure-mode fixes for `minimal-pixel-persona`.
+Battle-tested prompt templates and failure-mode fixes for `pixel-life` (像素人生 / Pixel Life).
 
 ---
 

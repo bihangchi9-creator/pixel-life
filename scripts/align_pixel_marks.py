@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic pixel-art facial mark alignment utility for minimal-pixel-persona.
+"""Deterministic pixel-art facial mark alignment utility for pixel-life (像素人生 / Pixel Life).
 
 Measures exact chin-relative facial mark coordinates and pixel-block size from a
 baseline faceless pixel avatar, then cleans drifted dots / accidental eyes from

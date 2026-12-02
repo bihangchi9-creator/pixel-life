@@ -1,21 +1,22 @@
 ---
-name: minimal-pixel-persona
+name: pixel-life
 description: >-
-  Generate cohesive, minimalist retro pixel-art personal avatars (1:1) and
-  matching real-scene widescreen backgrounds (16:9) from real-life photos.
-  Preserves a consistent faceless pixel identity (locking only signature facial
-  marks such as fixed-position moles or piercings instead of full eyes/mouth),
-  adapts each photo's real hairstyle and outfit, translates real places into
-  non-template lo-fi pixel banners, and enforces pixel-exact facial mark
-  alignment across a multi-era series. Trigger when the user wants to create or
-  extend a minimalist pixel-art avatar & banner series from real photos,
-  recolor/adapt an existing pixel persona across life stages or trips, or make
-  matching faceless couple/pair pixel avatars.
+  像素人生 (Pixel Life) — Generate cohesive, minimalist retro pixel-art personal
+  avatars (1:1) and matching real-scene widescreen backgrounds (16:9) from
+  real-life photos. Preserves a consistent faceless pixel identity (locking only
+  signature facial marks such as fixed-position moles or piercings instead of
+  full eyes/mouth), adapts each photo's real hairstyle and outfit, translates
+  real places into non-template lo-fi pixel banners, and enforces pixel-exact
+  facial mark alignment across a multi-era series. Trigger when the user
+  mentions 像素人生、Pixel Life、像素头像、像素风背景、根据照片生成像素风头像与背景,
+  wants to create or extend a minimalist pixel-art avatar & banner series from
+  real photos, recolor/adapt an existing pixel persona across life stages or
+  trips, or make matching faceless couple/pair pixel avatars.
 ---
 
-# Minimal Pixel Persona
+# 像素人生 · Pixel Life (`pixel-life`)
 
-Create a unified **minimalist retro pixel-art identity series** from real-life photos:
+Create a unified **minimalist retro pixel-art identity series** ("像素人生 / Pixel Life") from real-life photos:
 - **1:1 Square Avatars**: Centered front-facing bust on a flat solid backdrop, crisp 1px dark outlines, visible square pixel grid (`8×8` cell scale on `1024×1024`), restrained 5–6 tone flat shading, and **faceless minimalism** that keeps *only* the person's real iconic facial marks (moles, piercings, ear studs).
 - **16:9 Widescreen Backgrounds**: Real-life places translated into the exact same lo-fi pixel craft and palette — **never** reusing a generic static banner template across unrelated trips.
 
@@ -23,29 +24,29 @@ Built-in visual style anchors live in [`examples/`](./examples/) (7 complete the
 
 ---
 
-## Core Design Principles
+## Core Design Principles / 核心原则
 
-1. **Faceless Identity Lock (Never Mistake Moles for Eyes)**
+1. **Faceless Identity Lock — Never Mistake Moles for Eyes (无五官人格锁死)**
    - Keep the face completely blank (**zero eyes, zero eyebrows, zero nose, zero mouth**) unless the user explicitly asks for full facial features.
    - Preserve **only** the subject's unmistakable signature facial markers at consistent positions and pixel-block sizes:
-     - **Moles / Beauty Marks**: Fixed relative offset from chin-center `(dx, dy)` and fixed `1×1` pixel-art cell size (`8×8` px on `1024×1024`).
-     - **Piercings / Accessories**: E.g. vertical silver eyebrow piercing (two stacked crisp silver pixel studs), ear hoops, or studs — rendered cleanly on the same blank faceless canvas so partner/secondary avatars belong to the exact same visual universe.
-2. **Per-Photo Hairstyle Fidelity (Anti-Template Hair)**
+     - **Moles / Beauty Marks (痣)**: Fixed relative offset from chin-center `(dx, dy)` and fixed `1×1` pixel-art cell size (`8×8` px on `1024×1024`).
+     - **Piercings / Accessories (眉钉/耳饰)**: E.g. vertical silver eyebrow piercing (two stacked crisp silver pixel studs), ear hoops, or studs — rendered cleanly on the same blank faceless canvas so partner/secondary avatars belong to the exact same visual universe.
+2. **Per-Photo Hairstyle Fidelity — Anti-Template Hair (逐张照片还原真实发型)**
    - Never copy-paste the same hair silhouette across every photo. Inspect each photo for:
      - **Crown profile**: low close-fitting crown vs. softly rounded vs. natural spiky short crew-cut (毛寸) vs. cap-tucked crown. Avoid inflating straight hair into a giant round mushroom dome.
      - **Bangs**: open forehead, light airy straight bangs, wispy cap-brim fringes, or soft side-swept bangs.
      - **Ears & nape**: exposed vs. partially covered ears; clean tapered nape vs. straight dark wolf/mullet tail.
-3. **Real-Scene Backgrounds (Anti-Template Banners)**
+3. **Real-Scene Backgrounds — Anti-Template Banners (真实场景去模板化)**
    - Reuse **only** the pixel-art rendering craft (pixel grid scale, crisp 1px dark outlines, flat color blocks, uncluttered calm atmosphere).
    - **Never** repeat a fixed layout template (such as copying the same vending machine, bench, moon, and 3 birds onto unrelated cities).
    - Translate the user's real scene photo directly: extract iconic landmarks, local trees, railings, street furniture, and lighting, while omitting distracting foreground crowds, legs, or giant billboards.
-4. **Avatar–Background Palette Coupling**
+4. **Avatar–Background Palette Coupling (头像与背景配色联动)**
    - Derive a restrained **5–6 color low-saturation palette** from the real photo's outfit + environment.
    - Use the scene's dominant calm atmosphere color (sky, twilight slate, meadow sage, warm sunset sand, overcast gray-green) as the avatar's flat solid backdrop so every pair feels inseparable.
 
 ---
 
-## End-to-End Workflow
+## End-to-End Workflow / 标准流程
 
 ### Step 1: Collect Inputs & Lock Rules
 Confirm with the user before generating:
@@ -88,7 +89,7 @@ Image models almost always drift mole coordinates slightly across different avat
 
 ---
 
-## Bundled Resources
+## Bundled Resources / 内置资源
 
 - [`references/prompt-patterns.md`](./references/prompt-patterns.md): Complete prompt templates for avatars, faceless couple/partner variants, real-scene 16:9 backgrounds, hairstyle vocabulary, and common failure-mode fixes.
 - [`scripts/align_pixel_marks.py`](./scripts/align_pixel_marks.py): Python + Pillow utility to measure chin-relative facial mark coordinates and lock mark positions & pixel-block sizes across a full avatar series.
